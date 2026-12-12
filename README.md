@@ -7,7 +7,7 @@ A daily-updated list of semiconductor internships and new-grad roles for [Olin E
 The website also has an application tracker (Saved → Applied → Interviewing → Offer). It saves in your browser, and you can optionally sync it to your GitHub account to use it on any device.
 
 <!-- JOBS:START -->
-> **Last updated Dec 11, 2026** · **836** internships · **307** new-grad roles · **52** companies · US only
+> **Last updated Dec 12, 2026** · **836** internships · **302** new-grad roles · **49** companies · US only
 
 **Jump to:** [Internships](#internships) · [New Grad](#new-grad) · [About this list](#about) · 🆕 = added in the last 7 days
 
@@ -17,6 +17,12 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | :---: |
+| **Monolithic Power Systems** | 🆕 Field Applications Engineer Intern | San Jose, CA | 2026-12-12 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/San-Jose-CA/Field-Applications-Engineer-Intern_R-2192) |
+| **Renesas** | 🆕 Field Applications Engineer Intern | Bridgewater, NJ, US | 2026-12-11 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166683439) |
+| **Synopsys** | 🆕 Summer 2027: Agentic AI for Design & Verification Intern | Sunnyvale, California | 2026-12-10 | [Apply](https://careers.synopsys.com/job/sunnyvale/summer-2027-agentic-ai-for-design-and-verification-intern/44408/104487393584) |
+| **Teradyne** | 🆕 Digital Design Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Digital-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457942600/) |
+| **Skyworks** | 🆕 RF Design Summer/Fall Co-Op | Andover, MA, US, 01810 | — | [Apply](https://careers.skyworksinc.com/job/Andover-RF-Design-SummerFall-Co-Op-MA-01810/1457999700/) |
+| **Skyworks** | 🆕 Summer/Fall Co-Op Applications Engineering | Woburn, MA, US, 01801 | — | [Apply](https://careers.skyworksinc.com/job/Woburn-SummerFall-Co-Op-Applications-Engineering-MA-01801/1458002000/) |
 | **Texas Instruments** | 🆕 Digital Failure Analysis Intern - MS/PhD - Lehi, UT | Lehi, UT, United States | 2026-12-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016014) |
 | **Texas Instruments** | 🆕 Analog IC Design (AI/ML) Engineering Intern | Dallas, TX, United States | 2026-12-10 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020320) |
 | **Synopsys** | 🆕 R&D Intern - AI-driven FPGA (Summer 2027) | Sunnyvale, California, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/r-d-intern-ai-driven-fpga-summer-2027-e14d73ee) |
@@ -42,16 +48,12 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Monolithic Power Systems** | 🆕 IT Helpdesk Intern | San Jose, CA | 2026-12-09 | [Apply](https://monolithicpower.wd12.myworkdayjobs.com/mps_careers/job/San-Jose-CA/IT-Helpdesk-Intern_R-2181) |
 | **Renesas** | 🆕 Intern, Process Engineer | Palm Bay, Florida, US | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166023959) |
 | **Renesas** | 🆕 Intern- Equipment Maintenance Technician | Palm Bay, Florida, US | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166012869) |
-| **Renesas** | 🆕 Mixed-Signal System Design Intern | Austin, TX, US; Morrisville, North Carolina, US | 2026-12-08 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000166001572) |
 | **Ambiq** | 🆕 Analog Summer Intern | Austin, Texas, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469543009) |
 | **Ambiq** | 🆕 Physical Design Summer Intern | Austin, Texas, United States | 2026-12-08 | [Apply](https://job-boards.greenhouse.io/ambiqmicroinc/jobs/4469598009) |
-| **Renesas** | 🆕 Analog Design Intern | Duluth, GEORGIA, US | 2026-12-07 | [Apply](https://jobs.smartrecruiters.com/RenesasElectronics/744000165841319) |
 | **Infineon** | 🆕 Internship – Environmental Health and Safety | Leominster, MA | 2026-12-07 | [Apply](https://jobs.infineon.com/careers/job/563808972409766) |
 | **Synopsys** | 🆕 Summer 2027: R&D Software Engineering Intern, RedHawk-SC | Austin, Texas | 2026-12-06 | [Apply](https://careers.synopsys.com/job/austin/summer-2027-r-and-d-software-engineering-intern-redhawk-sc/44408/104313244480) |
 | **Synopsys** | 🆕 Summer 2027: R&D Intern - AI-Driven FPGA | Sunnyvale, California | 2026-12-06 | [Apply](https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-intern-ai-driven-fpga/44408/104330976512) |
 | **Synopsys** | 🆕 Summer 2027: Applications Engineering Intern – Emulation & HAV | Marlborough, Massachusetts | 2026-12-06 | [Apply](https://careers.synopsys.com/job/marlborough/summer-2027-applications-engineering-intern-emulation-and-hav/44408/104313244512) |
-| **Teradyne** | 🆕 Software Engineering Intern, Spring/Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Intern%2C-SpringSummer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1456912000/) |
-| **Teradyne** | 🆕 Software Engineering Intern, Summer 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1456916500/) |
 | **Skyworks** | 🆕 Manufacturing/Supplier Quality Summer/Fall Co-Op (June-Dec '27) | Newbury Park, CA, US, 91320 | — | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-ManufacturingSupplier-Quality-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1428729600/) |
 | **Skyworks** | 🆕 High frequency PA design, Summer/Fall Engineering Co-op (June-Dec '27) | Newbury Park, CA, US, 91320 | — | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-High-frequency-PA-design%2C-SummerFall-Engineering-Co-op-%28June-Dec-'27%29-CA-91320/1424304500/) |
 | **Skyworks** | 🆕 Machine Learning Modeling Summer/Fall Co-Op (June - Dec '27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Machine-Learning-Modeling-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1437686100/) |
@@ -62,16 +64,14 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Riverlane** | 🆕 PhD Engineering Internship 2027 | Cambridge, Massachusetts, United States | 2026-12-05 | [Apply](https://www.semidesignjobs.com/jobs/phd-engineering-internship-2027-83d1ebf9) |
 | **Lam Research** | 🆕 2027 Summer - Computational Software Engineering Intern - PhD | US-MA-Waltham (1037) | 2026-12-05 | [Apply](https://careers.lamresearch.com/careers/job/1099557272232) |
 | **Skyworks** | 🆕 Test Engineering Summer Intern (May-Aug '27) | Hillsboro, OR, US, 97006 | — | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Test-Engineering-Summer-Intern-%28May-Aug-'27%29-OR-97006/1456189900/) |
-| **Synopsys** | 🆕 R&D Intern, Zebu Emulation (Summer 2027) | Marlborough, Massachusetts, United States | 2026-12-04 | [Apply](https://www.semidesignjobs.com/jobs/r-d-intern-zebu-emulation-summer-2027-4b1d619d) |
-| **SK hynix America** | 🆕 ECC Design Engineering Intern | San Jose, California, United States | 2026-12-04 | [Apply](https://www.semidesignjobs.com/jobs/ecc-design-engineering-intern-a2163e4e) |
-| **Coherent** | 🆕 Electrical Engineer Intern | Fremont, CA, United States | 2026-12-04 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
-| **Western Digital** | 🆕 Summer 2027 Intern - Electroplating & Thin-Film Materials (HAMR) | San Jose, CA, US | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000165115080) |
-| **Western Digital** | 🆕 Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA, US | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000165094193) |
-| **Texas Instruments** | 🆕 Product/Test Engineer Intern - ATD | Dallas, TX, United States | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
-| **Coherent** | 🆕 Intern, Employee Experience | Santa Clara, CA, United States | 2026-12-03 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016414) |
-| **Synopsys** | 🆕 Summer 2027: R&D Intern - Zebu Emulation | Marlborough, Massachusetts | 2026-12-02 | [Apply](https://careers.synopsys.com/job/marlborough/summer-2027-r-and-d-intern-zebu-emulation/44408/104161946752) |
-| **Teradyne** | 🆕 Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1456052600/) |
-| **Skyworks** | 🆕 Software Characterization Engineering Intern | Chelmsford, US, 01824-2558 | — | [Apply](https://careers.skyworksinc.com/job/Chelmsford-Software-Characterization-Engineering-Intern-MA-01824-2558/1444239700/) |
+| **Coherent** | Electrical Engineer Intern | Fremont, CA, United States | 2026-12-04 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423) |
+| **Western Digital** | Summer 2027 Intern - Electroplating & Thin-Film Materials (HAMR) | San Jose, CA, US | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000165115080) |
+| **Western Digital** | Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer | Fremont, CA, US | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/westerndigital/744000165094193) |
+| **Texas Instruments** | Product/Test Engineer Intern - ATD | Dallas, TX, United States | 2026-12-03 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016016) |
+| **Coherent** | Intern, Employee Experience | Santa Clara, CA, United States | 2026-12-03 | [Apply](https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016414) |
+| **Synopsys** | Summer 2027: R&D Intern - Zebu Emulation | Marlborough, Massachusetts | 2026-12-02 | [Apply](https://careers.synopsys.com/job/marlborough/summer-2027-r-and-d-intern-zebu-emulation/44408/104161946752) |
+| **Teradyne** | Mixed-Signal and Analog Circuit Design Engineering Intern, Summer 2027, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Mixed-Signal-and-Analog-Circuit-Design-Engineering-Intern%2C-Summer-2027%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1456052600/) |
+| **Skyworks** | Software Characterization Engineering Intern | Chelmsford, US, 01824-2558 | — | [Apply](https://careers.skyworksinc.com/job/Chelmsford-Software-Characterization-Engineering-Intern-MA-01824-2558/1444239700/) |
 | **Texas Instruments** | Systems Engineering Intern -MEMS | Dallas, TX, United States | 2026-12-02 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) |
 | **Synopsys** | Computational Mechanics & Meshing Summer 2027 Internship | Sunnyvale, California | 2026-12-01 | [Apply](https://careers.synopsys.com/job/sunnyvale/computational-mechanics-and-meshing-summer-2027-internship/44408/104097323296) |
 | **Synopsys** | Summer 2027: R&D Engineer Intern - FPGA Logic Synthesis | Sunnyvale, California | 2026-12-01 | [Apply](https://careers.synopsys.com/job/sunnyvale/summer-2027-r-and-d-engineer-intern-fpga-logic-synthesis/44408/104097323216) |
@@ -83,6 +83,7 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Skyworks** | Component Engineering Summer/Fall Co-Op (June - Dec '27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Component-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454901000/) |
 | **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX, United States | 2026-11-30 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) |
 | **Skyworks** | Modeling Engineer Summer/Fall Co-Op (June-Dec '27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1454307200/) |
+| **Lightmatter** | Design Verification, Intern Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5493962008?gh_jid=5493962008) |
 | **SambaNova** | AI Performance Engineer Intern | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004) |
 | **SambaNova** | Cloud Platform Engineer Intern (San Jose) | San Jose, California, United States | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271352004) |
 | **SambaNova** | Compiler Engineer Intern | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270729004) |
@@ -94,7 +95,6 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **SambaNova** | Post-Silicon Validation Engineer Intern | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271200004) |
 | **SambaNova** | RTL Design Engineer Intern | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-25 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271328004) |
 | **SambaNova** | Runtime Engineer Intern | Austin, Texas, United States; San Jose, California, Unite… | 2026-11-24 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6270727004) |
-| **Lightmatter** | Design Verification, Intern Summer 2027 | Mountain View, CA; Boston, MA | 2026-11-24 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008) |
 | **Skyworks** | Firmware Co-Op | Hillsboro, OR, US, 97006 | — | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Firmware-Co-Op-OR-97006/1453487200/) |
 | **Skyworks** | Product Engineering Summer/Fall Co-Op (June-Dec'27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Product-Engineering-SummerFall-Co-Op-%28June-Dec'27%29-CA-92617/1453124300/) |
 | **Etched** | SI/PI Intern | San Jose | 2026-11-21 | [Apply](https://jobs.ashbyhq.com/Etched/45639738-0414-43e2-a5e7-b4acc928d62d) |
@@ -103,7 +103,6 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Texas Instruments** | Systems Engineering Intern (Robotics and AI) at Kilby Labs | Dallas, TX, United States | 2026-11-19 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016336) |
 | **Texas Instruments** | Synthetic Data for Edge AI System Engineer Intern | Dallas, TX, United States | 2026-11-19 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016339) |
 | **Texas Instruments** | Compute In-Memory System Engineer Intern | Dallas, TX, United States | 2026-11-19 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016331) |
-| **Lightmatter** | Analog Engineering Intern - Summer 2027 | Mountain View, CA; Boston, MA; Mountain View, CA | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008) |
 | **STMicroelectronics** | Hardware and Software Design Intern | Santa Clara, United States | 2026-10-27 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723228) |
 | **STMicroelectronics** | Embedded Software Sensor Algorithm Intern | Santa Clara, United States | 2026-10-20 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723240) |
 | **STMicroelectronics** | Software Algorithm Embedded Intern | Santa Clara, United States | 2026-10-20 | [Apply](https://stmicroelectronics.eightfold.ai/careers/job/563637173723239) |
@@ -115,6 +114,7 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Lightmatter** | Photonics Circuit Simulation Intern – Summer 2027 | Mountain View, CA | 2026-11-18 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008) |
 | **Lightmatter** | Electrical Engineering Intern - Summer 2027 | Boston, MA | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008) |
 | **Lightmatter** | Electrical Engineering Intern – Summer 2027 | Mountain View, CA | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5479814008?gh_jid=5479814008) |
+| **Lightmatter** | Analog Engineering Intern - Summer 2027 | Mountain View, CA; Boston, MA; Mountain View, CA | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473749008?gh_jid=5473749008) |
 | **Lightmatter** | Chip Architecture Intern – Summer 2027 | Boston, MA; Mountain View, CA | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5468924008?gh_jid=5468924008) |
 | **Lightmatter** | IT and Security Intern – Summer 2027 | Boston, MA | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008) |
 | **Lightmatter** | Systems Engineering, Intern Summer 2027 | Mountain View, CA | 2026-11-11 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008) |
@@ -137,7 +137,6 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Texas Instruments** | Kilby Labs RF Analog Design Intern - RF Modeling | Dallas, TX, United States | 2026-11-16 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016351) |
 | **Lightmatter** | Data & AI Platform, Intern - Summer 2027 | Boston, MA | 2026-11-12 | [Apply](https://boards.greenhouse.io/lightmatter/jobs/5474807008?gh_jid=5474807008) |
 | **Skyworks** | Test Engineering Intern (May-Aug '27) | Austin, TX, US, 78702 | — | [Apply](https://careers.skyworksinc.com/job/Austin-Test-Engineering-Intern-%28May-Aug-'27%29-TX-78702/1424368500/) |
-| **Skyworks** | RF Filter Design / BAW development Co-Op (Winter/Spring 2027) | Andover, MA, US, 01810 | — | [Apply](https://careers.skyworksinc.com/job/Andover-RF-Filter-Design-BAW-development-Co-Op-%28WinterSpring-2027%29-MA-01810/1430088800/) |
 | **Texas Instruments** | Product Engineering Failure Analysis Intern | Dallas, TX, United States | 2026-11-13 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016015) |
 | **Samsung Semiconductor** | 2027 SARC/ACL R&D Internship Program – Multiple Engineering Teams | 3900 N Capital of Texas Hwy Austin TX USA (+1 more) | 2026-11-13 | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/3900-N-Capital-of-Texas-Hwy-Austin-TX-USA/XMLNAME-2027-SARC-ACL-R-D-Internship-Program---Multiple-Engineering-Teams_R122243) |
 | **Analog Devices** | Design Evaluation Engineer - Summer 2027 | US, CA, San Jose, Rio Robles | 2026-11-13 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/Design-Evaluation-Engineer---Summer-2027_R266633) |
@@ -158,6 +157,7 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Entegris** | CMP Pad R&D Summer Intern - Summer 2027 | Hillsboro, OR | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Hillsboro-OR/CMP-Pad-R-D-Summer-Intern---Summer-2027_REQ-15865) |
 | **Entegris** | Research and Development Intern - Summer 2027 | San Luis Obispo, CA | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Research-and-Development-Intern---Summer-2027_REQ-15868) |
 | **Entegris** | Mechanical Engineering Intern - Summer 2027 | San Luis Obispo, CA | 2026-11-12 | [Apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/San-Luis-Obispo-CA/Mechanical-Engineering-Intern---Summer-2027_REQ-15866) |
+| **Skyworks** | RF Filter Design / BAW development Co-Op (Winter/Spring 2027) | Andover, MA, US, 01810 | — | [Apply](https://careers.skyworksinc.com/job/Andover-RF-Filter-Design-BAW-development-Co-Op-%28WinterSpring-2027%29-MA-01810/1430090300/) |
 | **Micron** | Intern - Category Supplier Management | Boise, ID - North Office | 30+ days ago | [Apply](https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---North-Office/Intern---Category-Supplier-Management_JR110910) |
 | **Intel** | Module Engineering PhD Intern New 2027 | US, Oregon, Hillsboro | 30+ days ago | [Apply](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineering-PhD-Intern-New-2027_JR0287021) |
 | **Vishay** | R&D Engineering Intern | Yankton, SD | 2026-11-12 | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/R-D-Engineering-Intern_JR-21904) |
@@ -554,17 +554,17 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Texas Instruments** | Portfolio Marketing Engineering Intern | Dallas, TX, United States | 2026-09-18 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017852) |
 | **Qualcomm** | Mechanical Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, … | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720741704) |
 | **Qualcomm** | Product Management Internship - Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720741706) |
+| **Qualcomm** | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, … | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740525) |
 | **Qualcomm** | Security (Product, Systems, Cyber) Engineering Internship - Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740636) |
+| **Qualcomm** | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Cl… | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740640) |
 | **Qualcomm** | RF/Analog Design/Mixed-Signal Engineering Internship – Summer 2027 | San Diego, California, United States of America; Tempe, A… | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740912) |
 | **Qualcomm** | IT Infrastructure & Cloud Engineering Internship – Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720741668) |
-| **Qualcomm** | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) / US CITIZENSHIP REQUIRED | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740540) |
+| **Qualcomm** | Information Technology (IT) Internship – Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720741716) |
 | **Qualcomm** | Software Engineering Internship - Summer 2027 | San Diego, California, United States of America; Austin, … | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740529) |
 | **Qualcomm** | Automotive Engineering Internship – Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740553) |
 | **Qualcomm** | Wireless Systems Engineering Internship - Summer 2027 | San Diego, California, United States of America; Boxborou… | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740637) |
 | **Qualcomm** | Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, … | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740649) |
-| **Qualcomm** | Machine Learning & Artificial Intelligence Engineering Internship – Summer 2027 | San Diego, California, United States of America; Austin, … | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740525) |
-| **Qualcomm** | Multimedia Engineering Internship – Summer 2027 | San Diego, California, United States of America; Santa Cl… | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740640) |
-| **Qualcomm** | Information Technology (IT) Internship – Summer 2027 | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720741716) |
+| **Qualcomm** | Qualcomm Government Technologies (QGOV) Engineering Internship – Summer 2027 (San Diego or Boulder) / US CITIZENSHIP REQUIRED | San Diego, California, United States of America | 2026-09-18 | [Apply](https://careers.qualcomm.com/careers/job/446720740540) |
 | **Infineon** | Internship - Assembly Equipment Engineer | Leominster, MA | 2026-09-17 | [Apply](https://jobs.infineon.com/careers/job/563808971993440) |
 | **Texas Instruments** | Systems Engineering Intern(SEM) - A&D | Dallas, TX, United States | 2026-09-15 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017921) |
 | **Texas Instruments** | Information Technology Intern – Data Engineering | Dallas, TX, United States | 2026-09-15 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017978) |
@@ -642,15 +642,11 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Skyworks** | RF Front-End Engineer Summer/Fall Co-Op (June-Dec '27) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-RF-Front-End-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1433516700/) |
 | **Skyworks** | Analog/Mixed-Signal Intern | Nashua, NH, US, 03062 | — | [Apply](https://careers.skyworksinc.com/job/Nashua-AnalogMixed-Signal-Intern-NH-03062/1435525900/) |
 | **Skyworks** | BAW Development Winter/Spring Co-Op (Jan-June '27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-BAW-Development-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-92617/1430510400/) |
-| **Skyworks** | RF Test Engineering Co-Op (June '27 - December '27) | Woburn, MA, US, 01801 | — | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Test-Engineering-Co-Op-%28June-'27-December-'27%29-MA-01801/1430083200/) |
 | **Skyworks** | Digital Supply Chain Summer/Fall Co-Op (June-Dec '27) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Digital-Supply-Chain-SummerFall-Co-Op-%28June-Dec-'27%29-CA-92617/1437448000/) |
 | **Skyworks** | Analog/mixed-signal Design Intern | Nashua, NH, US, 03062 | — | [Apply](https://careers.skyworksinc.com/job/Nashua-Analogmixed-signal-Design-Intern-NH-03062/1435410900/) |
-| **Skyworks** | Analog and RF circuit design Winter/Spring Co-Op (Jan-June '27) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Analog-and-RF-circuit-design-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-95134/1440042000/) |
-| **Skyworks** | Analog and RF circuit design Summer/Fall Co-Op (June-Dec '27) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Analog-and-RF-circuit-design-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1440040000/) |
 | **Skyworks** | Audio AI Engineering Intern-Summer 2027 | Hillsboro, OR, US, 97006 | — | [Apply](https://careers.skyworksinc.com/job/Hillsboro-Audio-AI-Engineering-Intern-Summer-2027-OR-97006/1419829600/) |
 | **Skyworks** | RF Module Design Engineer Co-op (Winter/Spring 2027) | Cedar Rapids, IA, US, 52411 | — | [Apply](https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Engineer-Co-op-%28WinterSpring-2027%29-IA-52411/1421228100/) |
 | **Skyworks** | RF Module Design Summer Intern | Cedar Rapids, IA, US, 52411 | — | [Apply](https://careers.skyworksinc.com/job/Cedar-Rapids-RF-Module-Design-Summer-Intern-IA-52411/1427591700/) |
-| **Skyworks** | Product Development Assembly/Tuning Co-Op (Summer/Fall 2027) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Product-Development-AssemblyTuning-Co-Op-%28SummerFall-2027%29-CA-95134/1420023100/) |
 | **Skyworks** | RF Module Design Co-Op (Winter/Spring 2027) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-RF-Module-Design-Co-Op-%28WinterSpring-2027%29-CA-92617/1423172300/) |
 | **Skyworks** | Power Amplifier IC Design Co-Op (Winter/Spring 2027) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Power-Amplifier-IC-Design-Co-Op-%28WinterSpring-2027%29-CA-92617/1423918700/) |
 | **Skyworks** | RFIC Design Summer Intern | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-RFIC-Design-Summer-Intern-CA-95134/1422354700/) |
@@ -665,12 +661,16 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Skyworks** | Analog Design Intern (Winter/Spring 2027) | Austin, TX, US, 78702 | — | [Apply](https://careers.skyworksinc.com/job/Austin-Analog-Design-Intern-%28WinterSpring-2027%29-TX-78702/1431939700/) |
 | **Skyworks** | Characterization Engineering Summer/Fall Co-Op (June-Dec '27) | Newbury Park, CA, US, 91320 | — | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-Characterization-Engineering-SummerFall-Co-Op-%28June-Dec-'27%29-CA-91320/1434277600/) |
 | **Skyworks** | Semiconductor Module Design Co-Op (Winter/Spring 2027) | Irvine, CA, US, 92617 | — | [Apply](https://careers.skyworksinc.com/job/Irvine-Semiconductor-Module-Design-Co-Op-%28WinterSpring-2027%29-CA-92617/1418787500/) |
+| **Skyworks** | Product Development Assembly/Tuning Co-Op (Summer/Fall 2027) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Product-Development-AssemblyTuning-Co-Op-%28SummerFall-2027%29-CA-95134/1420023100/) |
+| **Skyworks** | Analog and RF circuit design Winter/Spring Co-Op (Jan-June '27) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Analog-and-RF-circuit-design-WinterSpring-Co-Op-%28Jan-June-'27%29-CA-95134/1440042000/) |
+| **Skyworks** | Analog and RF circuit design Summer/Fall Co-Op (June-Dec '27) | San Jose, CA, US, 95134 | — | [Apply](https://careers.skyworksinc.com/job/San-Jose-Analog-and-RF-circuit-design-SummerFall-Co-Op-%28June-Dec-'27%29-CA-95134/1440040000/) |
+| **Skyworks** | RF Test Engineering Co-Op (June '27 - December '27) | Woburn, MA, US, 01801 | — | [Apply](https://careers.skyworksinc.com/job/Woburn-RF-Test-Engineering-Co-Op-%28June-'27-December-'27%29-MA-01801/1430083200/) |
 | **Silicon Labs** | Summer 2027 Internships | Austin | 30+ days ago | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Summer-2027-Internships_21056-1) |
 | **Silicon Labs** | Summer 2027 Internships - Design Engineering | Austin | 30+ days ago | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Summer-2027-Internships----Design-Engineering_21049-1) |
 | **SiFive** | Intern - Design Verification Infrastructure Engineer - Platform | Santa Clara California United States (+3 more) | — | [Apply](https://sifive.wd1.myworkdayjobs.com/sifivecareers/job/Santa-Clara-California-United-States/Intern---Design-Verification-Infrastructure-Engineer---Platform_R-101291-1) |
 | **Samsung Semiconductor** | 2027 Summer Internship | 1530 FM 973 Taylor, TX, USA | 30+ days ago | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/1530-FM-973-Taylor-TX-USA/XMLNAME-2027-Summer-Internship_R119158) |
-| **Qorvo** | Sales Data Analyst Intern | Hillsboro, OR, US, 97124 | — | [Apply](https://careers.qorvo.com/job/Hillsboro-Sales-Data-Analyst-Intern-OR-97124/1421951500/) |
 | **Qorvo** | Product Engineering Intern | Hillsboro, OR, US, 97124 | — | [Apply](https://careers.qorvo.com/job/Hillsboro-Product-Engineering-Intern-OR-97124/1421976600/) |
+| **Qorvo** | Sales Data Analyst Intern | Hillsboro, OR, US, 97124 | — | [Apply](https://careers.qorvo.com/job/Hillsboro-Sales-Data-Analyst-Intern-OR-97124/1421951500/) |
 | **Qorvo** | Software Engineer Intern | Richardson, TX, US, 75080 | — | [Apply](https://careers.qorvo.com/job/Richardson-Software-Engineer-Intern-TX-75080/1421457600/) |
 | **Qorvo** | Customer Quality Engineering Intern | Richardson, TX, US, 75081 | — | [Apply](https://careers.qorvo.com/job/Richardson-Customer-Quality-Engineering-Intern-TX-75081/1424374800/) |
 | **Onto Innovation** | Mechanical Systems Engineer Intern | Bloomington-MN | 30+ days ago | [Apply](https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers/job/Bloomington-MN/Mechanical-Systems-Engineer-Intern_R-5723) |
@@ -860,27 +860,21 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 
 | Company | Role | Location | Posted | Apply |
 | --- | --- | --- | --- | :---: |
+| **Teradyne** | 🆕 Applications Engineer - Rotational Development Program, New College Graduate (North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate-%28North-Reading%2C-MA%29-MA/1457950500/) |
 | **Texas Instruments** | 🆕 Test Engineer (HVP-DBB) | Dallas, Texas, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/test-engineer-hvp-dbb-097a0df2) |
 | **Renesas** | 🆕 Electrical Engineer | Duluth, Georgia, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/electrical-engineer-e0324698) |
-| **Hewlett Packard Enterprise** | 🆕 Early Career ASIC Design Verification Engineer | Chippewa Falls, Wisconsin, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/early-career-asic-design-verification-engineer-1b83aeb0) |
-| **Cisco Systems** | 🆕 ASIC Design Verification Engineer I | Durham, North Carolina, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/asic-design-verification-engineer-i-56cd9f07) |
 | **Cisco Systems** | 🆕 ASIC DFT Engineer I | Durham, North Carolina, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/asic-dft-engineer-i-567c1de2) |
 | **BAE Systems** | 🆕 Entry Level FPGA Design Engineer | Nashua, New Hampshire, United States | 2026-12-10 | [Apply](https://www.semidesignjobs.com/jobs/entry-level-fpga-design-engineer-ffb321dc) |
-| **Lam Research** | 🆕 Field Service Engineer 1 | US-VT-Vermont-Remote (1325); US-NM-New Mexico-Remote (1319) | 2026-10-23 | [Apply](https://careers.lamresearch.com/careers/job/1099556623264) |
 | **Onto Innovation** | 🆕 Systems Engineer 1 | Wilmington-MA (Jonspin) | 2026-12-10 | [Apply](https://wd1.myworkdaysite.com/recruiting/onto/ONTO_Careers/job/Wilmington-MA-Jonspin/Systems-Engineer-1_R-6723) |
 | **Cirrus Logic** | 🆕 Validation and Characterization Engineer - Entry Level / New College Graduate | Austin, Texas | 2026-01-22 | [Apply](https://jobs.eu.lever.co/cirrus/9d7d7902-daee-4fca-bd81-28d1dfde8108) |
 | **Arm** | 🆕 Graduate Engineer – AI/ML-Driven ASIC Test and Operations Automation | Austin, Texas | — | [Apply](https://careers.arm.com/job/austin/graduate-engineer-ai-ml-driven-asic-test-and-operations-automation/33099/98153222256) |
-| **Lam Research** | 🆕 Mechanical Engineer 1 | US-CA-Fremont (1003) | 2026-12-08 | [Apply](https://careers.lamresearch.com/careers/job/1099557067732) |
 | **Texas Instruments** | 🆕 Career Accelerator Program - Product Engineer | Lehi, Utah, United States | 2026-12-05 | [Apply](https://www.semidesignjobs.com/jobs/career-accelerator-program-product-engineer-db6da868) |
 | **SpaceX** | 🆕 Design Verification Engineer (Irvine) | Irvine, California, United States | 2026-12-05 | [Apply](https://www.semidesignjobs.com/jobs/design-verification-engineer-irvine-014038f4) |
 | **Lam Research** | 🆕 Field Service Engineer - Early Career Opportunity | US-TX-Austin (1021); US-OR-Hillsboro (1031); US-ID-Boise … | 2026-12-05 | [Apply](https://careers.lamresearch.com/careers/job/1099554765641) |
 | **Skyworks** | 🆕 Test Engineer 1 | Austin, TX, US, 78702 | — | [Apply](https://careers.skyworksinc.com/job/Austin-Test-Engineer-1-TX-78702/1456133000/) |
-| **Texas Instruments** | 🆕 Layout Designer | Dallas, Texas, United States | 2026-12-04 | [Apply](https://www.semidesignjobs.com/jobs/layout-designer-6ad28d2f) |
-| **SpaceX** | 🆕 Design Verification Engineer (Silicon Engineering) | Austin, Texas, United States | 2026-12-04 | [Apply](https://www.semidesignjobs.com/jobs/design-verification-engineer-silicon-engineering-7534687f) |
-| **Lam Research** | 🆕 Technical Game Designer 1 | US-CA-Fremont (1003) | 2026-12-04 | [Apply](https://careers.lamresearch.com/careers/job/1099557480223) |
-| **Apple** | 🆕 RF/Analog/Mixed Signal Engineer | Cupertino, California, United States | 2026-12-04 | [Apply](https://www.semidesignjobs.com/jobs/rf-analog-mixed-signal-engineer-f2dcbd32) |
-| **Teradyne** | 🆕 Customer Production Support Engineer, New College Graduate (Teradyne, Chandler AZ) | Chandler, AZ, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/) |
-| **Teradyne** | 🆕 Field Service Engineer, New College Graduate (Teradyne, Irvine CA) | Irvine, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Service-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Irvine-CA%29-CA-92602/1455506400/) |
+| **Lam Research** | Technical Game Designer 1 | US-CA-Fremont (1003) | 2026-12-04 | [Apply](https://careers.lamresearch.com/careers/job/1099557480223) |
+| **Teradyne** | Field Service Engineer, New College Graduate (Teradyne, Irvine CA) | Irvine, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Service-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Irvine-CA%29-CA-92602/1455506400/) |
+| **Teradyne** | Customer Production Support Engineer, New College Graduate (Teradyne, Chandler AZ) | Chandler, AZ, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Chandler-Customer-Production-Support-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Chandler-AZ%29-AZ-85224/1455307500/) |
 | **Infineon** | Graduate - Continuous Improvement Engineer | Leominster, MA | 2026-12-02 | [Apply](https://jobs.infineon.com/careers/job/563808972316804) |
 | **Infineon** | Graduate - Manufacturing Engineer | Leominster, MA | 2026-12-02 | [Apply](https://jobs.infineon.com/careers/job/563808972317780) |
 | **Skyworks** | Fabrication Technician 1 | Newbury Park, CA, US, 91320 | — | [Apply](https://careers.skyworksinc.com/job/Newbury-Park-Fabrication-Technician-1-CA-91320/1455148000/) |
@@ -971,6 +965,7 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **SambaNova** | Post-Silicon Validation Engineer, New Grad | San Jose, California, United States | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6236619004) |
 | **SambaNova** | Runtime Engineer - New Grad | Austin, Texas, United States; San Jose, California, Unite… | 2026-10-27 | [Apply](https://sambanova.ai/sambanova-available-positions/?gh_jid=6224843004) |
 | **Entegris** | Manufacturing Technician I- Nights | Decatur, TX | 2026-10-27 | [Apply](https://entegris.wd1.myworkdayjobs.com/EntegrisCareers/job/Decatur-TX/Manufacturing-Technician-I_REQ-14156) |
+| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1440199500/) |
 | **Teradyne** | Applications Engineer - Rotational Development Program, New College Graduate, (North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Applications-Engineer-Rotational-Development-Program%2C-New-College-Graduate%2C-%28North-Reading%2C-MA%29-MA/1444242500/) |
 | **Teradyne** | Technical Writer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Technical-Writer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1444529800/) |
 | **Analog Devices** | Field Applications Engineer (Graduate Rotational Program) | US, MN, Bloomington | 2026-10-27 | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MN-Bloomington/Field-Applications-Engineer--Graduate-Rotational-Program-_R267392) |
@@ -1073,6 +1068,7 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **NXP** | Technical Sales & Applications Program (TSAP) – Field Application Engineer, Entry Level | Austin Oakhill Office (+2 more) | 2026-10-08 | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Technical-Sales---Applications-Program--TSAP----Field-Application-Engineer--Entry-Level_R-10066745) |
 | **NXP** | Technical Sales & Applications Program (TSAP) – Technical Sales Engineer, Entry Level | Austin Oakhill Office (+2 more) | 2026-10-08 | [Apply](https://nxp.wd3.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Technical-Sales---Applications-Program--TSAP----Technical-Sales-Engineer--Entry-Level_R-10066743) |
 | **Texas Instruments** | 2027 Entry Level Manufacturing Maintenance Specialist (Dallas/Richardson, TX) | Richardson, TX, United States | 2026-10-06 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25018510) |
+| **Lam Research** | Field Service Engineer 1 | US-NM-New Mexico-Remote (1319) | 2026-09-29 | [Apply](https://careers.lamresearch.com/careers/job/1099556261879) |
 | **Infineon** | Graduate - Supply Chain Specialist | Leominster, MA | 2026-09-29 | [Apply](https://jobs.infineon.com/careers/job/563808972054584) |
 | **Cerebras** | Supplier Quality Engineer - New Grad | Sunnyvale, CA | 2026-09-18 | [Apply](https://jobs.ashbyhq.com/cerebras/04ce4198-d9b6-4aae-ad11-97708033f94a) |
 | **Qualcomm** | Machine Learning Engineer - College Graduate | San Diego, California, United States of America | 2026-09-17 | [Apply](https://careers.qualcomm.com/careers/job/446717859953) |
@@ -1086,9 +1082,8 @@ The website also has an application tracker (Saved → Applied → Interviewing 
 | **Vishay** | Associate Engineer | Marshall, MN; Yankton, SD | 30+ days ago | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Marshall-MN/Associate-Engineer_JR-21141) |
 | **Vishay** | Quality Engineer 1 | Yankton, SD | 30+ days ago | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Yankton-SD/Quality-Engineer-1_JR-19431-1) |
 | **Vishay** | Design Engineer I | Duluth, MN | 30+ days ago | [Apply](https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Duluth-MN/Design-Engineer-I_JR-18717) |
-| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Hardware-Verification-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1439675600/) |
-| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1441953400/) |
 | **Teradyne** | Test Engineer - New College Graduate (Ops Rotational Development Program, North Reading) | North Reading, MA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineer-New-College-Graduate-%28Ops-Rotational-Development-Program%2C-North-Reading%29-MA/1438443700/) |
+| **Teradyne** | Hardware Verification Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) | Agoura Hills, CA, US | — | [Apply](https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Hardware-Verification-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1441953400/) |
 | **Silicon Labs** | Software Engineer I | Austin | 30+ days ago | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1) |
 | **Semtech** | Process Technician I - Semiconductor Manufacturing | USA Colorado Springs Federal (+1 more) | 30+ days ago | [Apply](https://semtech.wd1.myworkdayjobs.com/SemtechCareers/job/USA---Colorado-Springs---Federal/Process-Technician-I---Semiconductor-Manufacturing_REQ3545) |
 | **Samsung Semiconductor** | Engineer I, Data Engineering | 6625 Excellence Way, Plano, TX, USA | 30+ days ago | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Engineer-I--Data-Engineering_R121061) |
